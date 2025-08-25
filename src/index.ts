@@ -12,10 +12,10 @@ export type TeamMemberParts = keyof TeamMember;
 export const team: TeamMember[] = [
   {
     name: "Daniel Sellers",
-    email: "daniel@designfrontier.net",
-    slackID: "D034S18KC22",
-    opsGenieID: "daniel.sellers@company.com",
-    jiraID: "620ac20f878c2f0072980f8e",
+    email: "daniel.sellers@voze.com",
+    slackID: "D082NDQBRQC",
+    opsGenieID: "daniel.sellers@voze.com",
+    jiraID: "712020:a080350f-2dd5-4c29-af8a-f117f24fa91e",
     githubID: "designfrontier",
   },
 ];
