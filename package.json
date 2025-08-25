@@ -1,6 +1,6 @@
 {
   "name": "@voze-hq/team",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "description": "Team Members list and config",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
