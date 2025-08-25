@@ -1,5 +1,5 @@
 {
-  "name": "team",
+  "name": "@voze-hq/team",
   "version": "1.3.0",
   "description": "Team Members list and config",
   "main": "dist/index.js",
@@ -10,7 +10,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/designfrontier/team.git"
+    "url": "git+https://github.com/voze-hq/team.git"
   },
   "files": [
     "dist/**/*"
