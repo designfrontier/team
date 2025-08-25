@@ -18,6 +18,14 @@ export const team: TeamMember[] = [
     jiraID: "712020:a080350f-2dd5-4c29-af8a-f117f24fa91e",
     githubID: "designfrontier",
   },
+  {
+    name: "Daniel Reich",
+    email: "daniel.reich@voze.com",
+    slackID: "D08268379LP",
+    opsGenieID: "daniel.reich@voze.com",
+    jiraID: "",
+    githubID: "",
+  },
 ];
 
 export const existsBySlack = (slackID: string): boolean => {
