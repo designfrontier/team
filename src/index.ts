@@ -10,6 +10,33 @@ export type TeamMember = {
 export type TeamMemberParts = keyof TeamMember;
 
 export const team: TeamMember[] = [
+
+  // List of all user's JIRA ids
+  //   https://voze.atlassian.net/rest/api/2/user/search?query=.&maxResults=1000
+  {
+    name: "Austin Blaser",
+    email: "austin.blaser@voze.com",
+    slackID: "",
+    opsGenieID: "",
+    jiraID: "712020:92407016-92e1-471e-a95f-a8ef3de04878",
+    githubID: "austin-voze",
+  },
+  {
+    name: "Braden Scothern",
+    email: "braden.scothern@voze.com",
+    slackID: "",
+    opsGenieID: "",
+    jiraID: "712020:bdf4075c-dd3c-4cd5-a9d9-7ddba085a19c",
+    githubID: "bscothern",
+  },
+  {
+    name: "Daniel Reich",
+    email: "daniel.reich@voze.com",
+    slackID: "D08268379LP",
+    opsGenieID: "daniel.reich@voze.com",
+    jiraID: "712020:2dff6f09-7221-4789-870a-7fa3732eafb9",
+    githubID: "daniel-reich",
+  },
   {
     name: "Daniel Sellers",
     email: "daniel.sellers@voze.com",
@@ -19,12 +46,44 @@ export const team: TeamMember[] = [
     githubID: "designfrontier",
   },
   {
-    name: "Daniel Reich",
-    email: "daniel.reich@voze.com",
-    slackID: "D08268379LP",
-    opsGenieID: "daniel.reich@voze.com",
-    jiraID: "",
-    githubID: "",
+    name: "Jason Braegger",
+    email: "jason.braegger@voze.com",
+    slackID: "D0847CG1AAC",
+    opsGenieID: "jason.braegger@voze.com",
+    jiraID: "712020:8e1eb81c-2405-48c9-a933-36e748b14a9a",
+    githubID: "com4",
+  },
+  {
+    name: "McKay Michaelis",
+    email: "mckay.michaelis@voze.com",
+    slackID: "D095A9Q8X1V",
+    opsGenieID: "mckaymichaelis-voze",
+    jiraID: "712020:dad0dc4d-668a-4376-b0fa-b21c81187a3f",
+    githubID: "mckaymichaelis-voze",
+  },
+  {
+    name: "RJ Smith",
+    email: "rj@voze.com",
+    slackID: "",
+    opsGenieID: "rj@voze.com",
+    jiraID: "712020:8ed98935-fd27-469a-8482-d48aba56c1e3",
+    githubID: "AreJay-Smith",
+  },
+  {
+    name: "Scott Larsen",
+    email: "scott.larson@voze.com",
+    slackID: "",
+    opsGenieID: "",
+    jiraID: "712020:8439e043-a5b5-4e3b-aa78-177d8f75a3be",
+    githubID: "lottscarson",
+  },
+  {
+    name: "William Shupe",
+    email: "william.shupe@voze.com",
+    slackID: "",
+    opsGenieID: "",
+    jiraID: "712020:fcee6ae2-1bd2-4fb4-b8dd-28de17c7de91",
+    githubID: "williamshupe",
   },
 ];
 
